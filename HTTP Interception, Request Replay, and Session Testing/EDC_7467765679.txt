@@ -1,0 +1,3 @@
+HTTP Interception, Request Replay, and Session Testing
+
+Capturing HTTP requests, replaying them manually without using the UI, and analyzing session cookies to understand how authentication works in a web application.
